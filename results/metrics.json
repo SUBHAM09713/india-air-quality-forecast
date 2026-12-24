@@ -1,0 +1,324 @@
+{
+  "station_days": 386626,
+  "stations": 179,
+  "cities": 20,
+  "quality_flags": {
+    "flag_pm25_gt_pm10": 945,
+    "flag_nonpositive": 184,
+    "flag_stuck": 566,
+    "flag_outlier": 917,
+    "flag_any": 2425
+  },
+  "composition_bias": {
+    "random 30% of stations offline": {
+      "city_days": 6774,
+      "plain_mean_error_pct": 5.5,
+      "plain_mean_bias_pct": 0.0,
+      "ratio_estimator_error_pct": 5.4
+    },
+    "most polluted station offline": {
+      "city_days": 6774,
+      "plain_mean_error_pct": 8.9,
+      "plain_mean_bias_pct": -8.9,
+      "ratio_estimator_error_pct": 8.0
+    }
+  },
+  "gap_filling_mae": {
+    "1": {
+      "carry last value forward": 8.4,
+      "linear interpolation": 6.2,
+      "seasonal average": 23.0,
+      "interpolate the anomaly from seasonal": 6.2
+    },
+    "3": {
+      "carry last value forward": 10.2,
+      "linear interpolation": 7.9,
+      "seasonal average": 21.6,
+      "interpolate the anomaly from seasonal": 7.9
+    },
+    "7": {
+      "carry last value forward": 12.0,
+      "linear interpolation": 9.2,
+      "seasonal average": 21.2,
+      "interpolate the anomaly from seasonal": 9.2
+    },
+    "14": {
+      "carry last value forward": 13.4,
+      "linear interpolation": 11.1,
+      "seasonal average": 22.1,
+      "interpolate the anomaly from seasonal": 11.2
+    }
+  },
+  "forecast": {
+    "train_rows": 29220,
+    "test_rows": 14620,
+    "by_h": {
+      "1": {
+        "persistence (today's value)": {
+          "mae": 8.2,
+          "aqi_category_acc": 0.762
+        },
+        "seasonal average": {
+          "mae": 22.6,
+          "aqi_category_acc": 0.48
+        },
+        "gradient boosting": {
+          "mae": 7.5,
+          "aqi_category_acc": 0.778
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 7.3,
+          "aqi_category_acc": 0.782
+        }
+      },
+      "2": {
+        "persistence (today's value)": {
+          "mae": 11.1,
+          "aqi_category_acc": 0.682
+        },
+        "seasonal average": {
+          "mae": 22.6,
+          "aqi_category_acc": 0.479
+        },
+        "gradient boosting": {
+          "mae": 9.7,
+          "aqi_category_acc": 0.71
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 9.0,
+          "aqi_category_acc": 0.73
+        }
+      },
+      "3": {
+        "persistence (today's value)": {
+          "mae": 12.6,
+          "aqi_category_acc": 0.648
+        },
+        "seasonal average": {
+          "mae": 22.5,
+          "aqi_category_acc": 0.479
+        },
+        "gradient boosting": {
+          "mae": 10.7,
+          "aqi_category_acc": 0.68
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 9.7,
+          "aqi_category_acc": 0.709
+        }
+      },
+      "4": {
+        "persistence (today's value)": {
+          "mae": 13.5,
+          "aqi_category_acc": 0.626
+        },
+        "seasonal average": {
+          "mae": 22.5,
+          "aqi_category_acc": 0.479
+        },
+        "gradient boosting": {
+          "mae": 11.2,
+          "aqi_category_acc": 0.667
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 10.0,
+          "aqi_category_acc": 0.701
+        }
+      },
+      "5": {
+        "persistence (today's value)": {
+          "mae": 14.0,
+          "aqi_category_acc": 0.617
+        },
+        "seasonal average": {
+          "mae": 22.5,
+          "aqi_category_acc": 0.479
+        },
+        "gradient boosting": {
+          "mae": 11.6,
+          "aqi_category_acc": 0.656
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 10.3,
+          "aqi_category_acc": 0.689
+        }
+      },
+      "6": {
+        "persistence (today's value)": {
+          "mae": 14.3,
+          "aqi_category_acc": 0.611
+        },
+        "seasonal average": {
+          "mae": 22.5,
+          "aqi_category_acc": 0.48
+        },
+        "gradient boosting": {
+          "mae": 11.9,
+          "aqi_category_acc": 0.653
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 10.5,
+          "aqi_category_acc": 0.685
+        }
+      },
+      "7": {
+        "persistence (today's value)": {
+          "mae": 14.6,
+          "aqi_category_acc": 0.606
+        },
+        "seasonal average": {
+          "mae": 22.4,
+          "aqi_category_acc": 0.48
+        },
+        "gradient boosting": {
+          "mae": 12.1,
+          "aqi_category_acc": 0.649
+        },
+        "gradient boosting + perfect weather forecast": {
+          "mae": 10.5,
+          "aqi_category_acc": 0.683
+        }
+      }
+    },
+    "by_city_h1": {
+      "Agra": {
+        "mean_pm25": 36.2,
+        "persistence": 7.1,
+        "gbm": 6.6
+      },
+      "Ahmedabad": {
+        "mean_pm25": 50.4,
+        "persistence": 8.0,
+        "gbm": 7.4
+      },
+      "Bengaluru": {
+        "mean_pm25": 30.9,
+        "persistence": 4.0,
+        "gbm": 3.8
+      },
+      "Bhopal": {
+        "mean_pm25": 42.7,
+        "persistence": 8.5,
+        "gbm": 7.8
+      },
+      "Chandigarh": {
+        "mean_pm25": 60.9,
+        "persistence": 11.9,
+        "gbm": 10.5
+      },
+      "Chennai": {
+        "mean_pm25": 29.0,
+        "persistence": 5.8,
+        "gbm": 5.5
+      },
+      "Delhi": {
+        "mean_pm25": 101.2,
+        "persistence": 21.7,
+        "gbm": 19.5
+      },
+      "Guwahati": {
+        "mean_pm25": 54.2,
+        "persistence": 10.4,
+        "gbm": 9.5
+      },
+      "Hyderabad": {
+        "mean_pm25": 33.2,
+        "persistence": 3.0,
+        "gbm": 3.0
+      },
+      "Jaipur": {
+        "mean_pm25": 54.4,
+        "persistence": 9.1,
+        "gbm": 8.1
+      },
+      "Kanpur": {
+        "mean_pm25": 45.5,
+        "persistence": 9.1,
+        "gbm": 8.1
+      },
+      "Kolkata": {
+        "mean_pm25": 44.9,
+        "persistence": 7.4,
+        "gbm": 6.8
+      },
+      "Lucknow": {
+        "mean_pm25": 57.2,
+        "persistence": 10.0,
+        "gbm": 8.9
+      },
+      "Mumbai": {
+        "mean_pm25": 34.1,
+        "persistence": 5.0,
+        "gbm": 4.7
+      },
+      "Nagpur": {
+        "mean_pm25": 46.2,
+        "persistence": 7.6,
+        "gbm": 6.9
+      },
+      "Patna": {
+        "mean_pm25": 66.9,
+        "persistence": 11.7,
+        "gbm": 10.5
+      },
+      "Pune": {
+        "mean_pm25": 38.3,
+        "persistence": 5.0,
+        "gbm": 4.8
+      },
+      "Thiruvananthapuram": {
+        "mean_pm25": 25.8,
+        "persistence": 4.4,
+        "gbm": 4.1
+      },
+      "Varanasi": {
+        "mean_pm25": 24.9,
+        "persistence": 4.9,
+        "gbm": 4.6
+      },
+      "Visakhapatnam": {
+        "mean_pm25": 48.6,
+        "persistence": 8.9,
+        "gbm": 8.5
+      }
+    },
+    "by_season_h1": {
+      "winter (Nov-Feb)": {
+        "persistence (today's value)": 11.6,
+        "gradient boosting": 10.8,
+        "mean_pm25": 70.1
+      },
+      "summer (Mar-May)": {
+        "persistence (today's value)": 7.5,
+        "gradient boosting": 6.9,
+        "mean_pm25": 42.2
+      },
+      "monsoon (Jun-Sep)": {
+        "persistence (today's value)": 4.7,
+        "gradient boosting": 4.3,
+        "mean_pm25": 25.4
+      },
+      "October": {
+        "persistence (today's value)": 10.2,
+        "gradient boosting": 9.0,
+        "mean_pm25": 48.7
+      }
+    },
+    "very_poor_alerts_h1": {
+      "days": 486,
+      "persistence (today's value)": {
+        "recall": 0.72,
+        "precision": 0.719
+      },
+      "seasonal average": {
+        "recall": 0.66,
+        "precision": 0.226
+      },
+      "gradient boosting": {
+        "recall": 0.693,
+        "precision": 0.806
+      }
+    }
+  },
+  "minutes": 0.8
+}
